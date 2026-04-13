@@ -1,0 +1,150 @@
+.column {
+  flex: 0 0 280px;
+  min-width: 280px;
+  max-width: 280px;
+  background: #f7f7f7;
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  border-top: 3px solid #ecad0a;
+  transition: background-color 0.15s ease;
+}
+
+.column.over {
+  background: #fff8e6;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #032147;
+  margin: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  user-select: none;
+}
+
+.title:hover {
+  color: #209dd7;
+}
+
+.count {
+  font-size: 12px;
+  font-weight: 500;
+  color: #888888;
+  background: #e5e5e5;
+  padding: 2px 8px;
+  border-radius: 10px;
+}
+
+.titleInput {
+  font-size: 14px;
+  font-weight: 600;
+  color: #032147;
+  border: none;
+  background: #ffffff;
+  padding: 4px 8px;
+  border-radius: 4px;
+  width: 100%;
+  outline: none;
+  border: 2px solid #209dd7;
+}
+
+.cardList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-height: 60px;
+  flex: 1;
+}
+
+.addCardBtn {
+  background: none;
+  border: none;
+  padding: 8px 12px;
+  font-size: 13px;
+  color: #209dd7;
+  cursor: pointer;
+  text-align: left;
+  border-radius: 6px;
+  transition: background-color 0.15s ease;
+}
+
+.addCardBtn:hover {
+  background: rgba(32, 157, 215, 0.1);
+}
+
+.addForm {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: #ffffff;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #e5e5e5;
+}
+
+.addInput,
+.addTextarea {
+  font-size: 13px;
+  padding: 8px;
+  border: 1px solid #e5e5e5;
+  border-radius: 6px;
+  outline: none;
+  font-family: inherit;
+}
+
+.addInput:focus,
+.addTextarea:focus {
+  border-color: #209dd7;
+}
+
+.addTextarea {
+  resize: none;
+  min-height: 60px;
+}
+
+.addFormActions {
+  display: flex;
+  gap: 8px;
+}
+
+.addBtn {
+  background: #753991;
+  color: #ffffff;
+  border: none;
+  padding: 8px 16px;
+  font-size: 13px;
+  font-weight: 500;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.addBtn:hover {
+  background: #5c2d75;
+}
+
+.cancelBtn {
+  background: none;
+  border: none;
+  padding: 8px 12px;
+  font-size: 13px;
+  color: #888888;
+  cursor: pointer;
+  transition: color 0.15s ease;
+}
+
+.cancelBtn:hover {
+  color: #032147;
+}

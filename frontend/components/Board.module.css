@@ -1,0 +1,15 @@
+.board {
+  display: flex;
+  gap: 20px;
+  padding: 24px;
+  min-height: calc(100vh - 80px);
+  overflow-x: auto;
+  align-items: flex-start;
+}
+
+@media (max-width: 768px) {
+  .board {
+    padding: 16px;
+    gap: 12px;
+  }
+}

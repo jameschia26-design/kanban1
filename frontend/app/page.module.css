@@ -1,0 +1,19 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  padding: 20px 24px 0;
+  border-bottom: 1px solid #e5e5e5;
+  background: #ffffff;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #032147;
+  margin: 0 0 16px;
+  letter-spacing: -0.5px;
+}

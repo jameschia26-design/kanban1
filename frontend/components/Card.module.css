@@ -1,0 +1,65 @@
+.card {
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 12px 16px;
+  cursor: grab;
+  position: relative;
+  border: 1px solid #e5e5e5;
+  transition: box-shadow 0.15s ease, transform 0.15s ease, opacity 0.15s ease;
+}
+
+.card:hover {
+  box-shadow: 0 4px 12px rgba(3, 33, 71, 0.1);
+  transform: translateY(-1px);
+}
+
+.card:active {
+  cursor: grabbing;
+}
+
+.card.dragging {
+  opacity: 0.5;
+  box-shadow: 0 8px 24px rgba(3, 33, 71, 0.15);
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #032147;
+  margin: 0;
+}
+
+.details {
+  font-size: 12px;
+  color: #888888;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.deleteBtn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: none;
+  border: none;
+  padding: 4px;
+  cursor: pointer;
+  color: #888888;
+  opacity: 0;
+  transition: opacity 0.15s ease, color 0.15s ease;
+  border-radius: 4px;
+}
+
+.card:hover .deleteBtn {
+  opacity: 1;
+}
+
+.deleteBtn:hover {
+  color: #753991;
+}
